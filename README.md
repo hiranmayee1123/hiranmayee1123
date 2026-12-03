@@ -1,43 +1,22 @@
-<h3 align="center">Machine Learning and Data Science Aspirant, Master's Student at Clemson University</h3>
+# Hi, I’m Sai Hiranmayee
 
+**Systems Engineer II · High-Performance Computing**
 
-![Howdy there!!](https://user-images.githubusercontent.com/62197337/128387434-e19d33d5-ab2e-42c2-8635-09d72d475347.gif)
+I support research computing at Cold Spring Harbor Laboratory (CSHL). I work on Slurm clusters, maintain scientific software environments, and troubleshoot the issues researchers run into when running jobs on CPU and GPU systems.
 
+I earned my M.S. in Computer Science from Clemson University.
 
+## What I work on
 
-<p > <img src="https://komarev.com/ghpvc/?username=hiranmayee1123&label=Profile%20views&color=0e75b6&style=flat" alt="hiranmayee1123" /> </p>
+- **Slurm and Linux** — Investigate job failures, scheduling behavior, and compute node issues.
+- **Scientific software** — Build and maintain software with EasyBuild and Lmod so researchers can load the versions their workflows need.
+- **GPU computing** — Validate CUDA and PyTorch environments on NVIDIA H100 and V100 systems.
+- **Research computing access** — Support Open OnDemand and JupyterHub for interactive cluster workflows.
 
+## Open-source interests
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hiranmayee1123" alt="hiranmayee1123" /></a> </p>
+I’m interested in building small tools and examples that make HPC easier to use, especially for diagnosing Slurm job failures and helping researchers checkpoint and resume long-running jobs.
 
-- 🔭 I’m currently working on [Power BI](https://github.com/hiranmayee1123/-50-days-data-structures)
+## Connect
 
-- 👩‍💻 Pursuing Master's in Computer Science at Clemson University
-
-- 🌱 I’m currently learning **SQL**
-
-- 👯 I’m looking to collaborate on **ML and Data Science related projects**
-
-- 👩🏻 Pronouns [she/Ame/Aval/Kanojo](she/Ame/Aval/Kanojo)
-
-- 💬 Ask me about **Python,Opencv,Power BI,Machine Learning**
-
-- 📫 How to reach me **hiranmayee1123@gmail.com**
-
-- ⚡ Fun fact **Loquacious, Extrovert**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/sai-hiranmayee-56b455192/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="https://www.linkedin.com/in/sai-hiranmayee-56b455192/" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://auth.geeksforgeeks.org/user/hiranmayee1123" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/geeksforgeeks.svg" alt="https://auth.geeksforgeeks.org/user/hiranmayee1123" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hiranmayee1123&show_icons=true&locale=en&layout=compact" alt="hiranmayee1123" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hiranmayee1123&show_icons=true&locale=en" alt="hiranmayee1123" /></p>
-
-<b>show some ❤ by sharing and starring repo's</b>
-
+[LinkedIn](https://www.linkedin.com/in/sai-hiranmayee-56b455192/) · [Email](mailto:hiranmayee1123@gmail.com)
